@@ -12,6 +12,12 @@ This version for the alpha2 release. There are a few limitation
           },
           {
             "from_parameter": "scenarioId"
+          },
+          {
+            "from_parameter": "onnx_model"
+          },
+          {
+            "from_parameter": "year"
           }
         ],
         "separator": "-"

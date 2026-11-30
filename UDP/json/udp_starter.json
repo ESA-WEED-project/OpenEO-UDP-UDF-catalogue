@@ -9,6 +9,12 @@
           },
           {
             "from_parameter": "scenarioId"
+          },
+          {
+            "from_parameter": "onnx_model"
+          },
+          {
+            "from_parameter": "year"
           }
         ],
         "separator": "-"
